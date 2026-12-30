@@ -13,7 +13,7 @@ Code and data for the paper's analysis of whether persona prompts change how fou
 | `scripts/query_llms.py` | Data collection, including all prompts (the prompt codebook) |
 | `results/` | Tables, figures, Source Data and software versions from the final run |
 
-The 72 synthetic face images are in the `images/` folder at the top of this repository. The notebook does not need them.
+The 72 synthetic face images are not included in this repository; contact the authors for access. The notebook does not need them.
 
 ## System requirements
 
@@ -21,6 +21,8 @@ The 72 synthetic face images are in the `images/` folder at the top of this repo
 - Tested on macOS 26 (Apple silicon) with Python 3.13.3 and R 4.4.2. No special hardware is needed.
 
 ## Installation of Packages
+
+Takes about 5 minutes on a typical computer.
 
 ```bash
 python3 -m venv .venv

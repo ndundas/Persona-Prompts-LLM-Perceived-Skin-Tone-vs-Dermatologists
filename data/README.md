@@ -1,6 +1,8 @@
 # Data
 
-`monk_scale.png` is the Monk Skin Tone Scale reference shown to the LLMs and dermatologists; it is not study data and is included so the collection script can run.
+The study data in this folder (the CSV files) are licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). If you reuse them, please cite the associated paper (see `CITATION.cff`).
+
+`monk_scale.png` is the Monk Skin Tone Scale reference shown to the LLMs and dermatologists; it is not study data and is included so the collection script can run. Credit: Monk Skin Tone Scale by Ellis Monk, released by Google (https://skintone.google) under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). It is third-party material, not part of our study data.
 
 ## `long_df.csv`: 3,396 valid ratings
 
