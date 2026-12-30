@@ -1,0 +1,8 @@
+keys.env
+*.env
+!scripts/keys.env.example
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+data/new_run/

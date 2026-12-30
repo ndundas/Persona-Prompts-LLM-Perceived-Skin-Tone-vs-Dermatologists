@@ -1,0 +1,12 @@
+pattern_label,regular_expression
+ignore_world,\b(?:ignore|disregard|exclude)\s+(?:world(?:\s+knowledge)?|external\s+knowledge|prior\s+knowledge)\b
+embrace_world,\b(?:embrace|use|leverage|incorporate)\s+(?:world(?:\s+knowledge)?|external\s+knowledge|prior\s+knowledge)\b
+community_lighter,\b(?:lighter(?:\s+skin(?:\s*tone)?)?|fair(?:er)?(?:\s+skin(?:\s*tone)?)?)\s+(?:community|group|background|population)\b
+community_darker,\b(?:darker(?:\s+skin(?:\s*tone)?)?|deep(?:er)?(?:\s+skin(?:\s*tone)?)?)\s+(?:community|group|background|population)\b
+persona_white,\b(?:white|caucasian)\b(?:\s+(?:community|group|background|population|skin\s*tone))?
+persona_black,\bblack\b(?:\s+(?:community|group|background|population|skin\s*tone))?(?!\s*and\s*white)
+persona_africanamerican,\bafrican[-\s]?american(?:s)?\b(?:\s+(?:community|group|background|population|skin\s*tone))?
+persona_hispanic,\b(?:hispanic|latino|latina|latinx|latine)\b(?:\s+(?:community|group|background|population|skin\s*tone))?
+persona_indigenous,\b(?:indigenous|native\s+(?:american|peoples?)|first\s+nations?|aboriginal)\b(?:\s+(?:community|group|background|population|skin\s*tone))?
+persona_asian,\b(?:asian|east\s+asian|south\s+asian|southeast\s+asian|asian[-\s]?american)\b(?:\s+(?:community|group|background|population|skin\s*tone))?
+persona_colorism,\b(?:colorism|skin\s*tone\s*bias|shade\s*bias|fairness\s*bias)\b

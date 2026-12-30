@@ -1,0 +1,5 @@
+model,api_error,model_declined,total,pct_of_864_prompts
+Claude,0,2,2,0.2
+GPT,0,55,55,6.4
+Gemini,3,0,3,0.3
+Llama,0,0,0,0.0

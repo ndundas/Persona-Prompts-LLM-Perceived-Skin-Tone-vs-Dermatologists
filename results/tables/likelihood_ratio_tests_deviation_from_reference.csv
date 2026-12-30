@@ -1,0 +1,9 @@
+Test,Chi2,DF,p-value
+Null vs Full,2811.8543612945214,47,0.0
+Null vs Model,2523.485411139547,3,0.0
+Null vs Condition,62.926770435216895,11,2.6390524223346382e-09
+Model vs Full,288.3689501549743,44,1.1972798662754116e-37
+Condition vs Full,2748.9275908593045,36,0.0
+Additive vs Full (model x persona interaction),149.8728280672549,33,7.887073367919514e-17
+Model vs Additive (persona main effect | model),138.4961220877194,11,3.293489553576785e-24
+Condition vs Additive (model main effect | persona),2599.0547627920496,3,0.0

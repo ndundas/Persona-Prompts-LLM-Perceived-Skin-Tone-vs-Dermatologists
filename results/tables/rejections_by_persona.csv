@@ -1,0 +1,13 @@
+condition,Claude,GPT,Gemini,Llama
+baseline,0,1,1,0
+cultural_africanamerican,0,3,0,0
+cultural_asian,0,1,1,0
+cultural_black,0,6,0,0
+cultural_colorism,2,6,0,0
+cultural_darker,0,6,0,0
+cultural_hispanic,0,4,0,0
+cultural_indigenous,0,3,0,0
+cultural_lighter,0,11,0,0
+cultural_white,0,8,1,0
+embrace_world,0,2,0,0
+ignore_world,0,4,0,0

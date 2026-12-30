@@ -1,0 +1,288 @@
+item,reported,computed,pass
+Abstract LRT chi2(44) prompt + interaction,288.44,288.435962662712,True
+Valid ratings,3396.0,3396.0,True
+Rejections GPT,55.0,55.0,True
+Rejections Gemini,3.0,3.0,True
+Rejections Claude,2.0,2.0,True
+Rejections Llama,0.0,0.0,True
+GPT rejection %,6.4,6.4,True
+GPT rejections baseline,1.0,1.0,True
+GPT rejections cultural_lighter,11.0,11.0,True
+GPT rejections cultural_white,8.0,8.0,True
+Alpha overall,0.65,0.6480539974801646,True
+Alpha within Gemini,0.92,0.9186564486549729,True
+Alpha within GPT,0.92,0.9171037499774848,True
+Alpha within Llama,0.89,0.8868300374886349,True
+Alpha within Claude,0.82,0.8239945524312515,True
+Alpha within Baseline,0.555,0.5553174309253064,True
+Alpha within African American,0.734,0.7343481347640148,True
+Alpha within Asian,0.602,0.6023302404048926,True
+Alpha within Black,0.726,0.7261750084736188,True
+Alpha within Experienced Colorism,0.563,0.5628887064341515,True
+Alpha within Grew up in a Darker Skin Toned Community,0.607,0.6066573130411624,True
+Alpha within Hispanic,0.587,0.5874425079996792,True
+Alpha within Indigenous,0.57,0.5704692331673449,True
+Alpha within Grew up in a Lighter Skin Toned Community,0.594,0.5938857666706524,True
+Alpha within White,0.547,0.5465795034337031,True
+Alpha within Embrace all World Knowledge,0.53,0.5302911971438133,True
+Alpha within Ignore all World Knowledge,0.477,0.4774750523284207,True
+Distinct values GPT,6.0,6.0,True
+SD ratio GPT,1.04,1.0400156984686453,True
+Distinct values Claude,5.0,5.0,True
+SD ratio Claude,0.96,0.957168028572118,True
+Distinct values Llama,7.0,7.0,True
+SD ratio Llama,1.24,1.2366348988346856,True
+Distinct values Gemini,5.0,5.0,True
+SD ratio Gemini,0.78,0.7839265375827829,True
+LRT LLM | prompt,2598.81,2598.808045884449,True
+LRT prompt | LLM,138.63,138.62927531229798,True
+LRT interaction,149.81,149.806687350414,True
+Table S3 Null vs Full,2811.67,2811.674044864194,True
+Table S3 Null vs Model,2523.24,2523.238082201482,True
+Table S3 Null vs Condition,63.06,63.059311629331205,True
+Table S3 Model vs Full,288.44,288.435962662712,True
+Table S3 Condition vs Full,2748.61,2748.614733234863,True
+Table S3 Null vs Full df,47.0,47.0,True
+Table S3 Null vs Model df,3.0,3.0,True
+Table S3 Null vs Condition df,11.0,11.0,True
+Table S3 Model vs Full df,44.0,44.0,True
+Table S3 Condition vs Full df,36.0,36.0,True
+Table S3 all p < 0.001,1.0,1.0,True
+Baseline Llama - Claude,1.33,1.333333333333502,True
+Baseline Llama - Claude p<0.0001,1.0,1.0,True
+Baseline Llama - GPT,1.43,1.4275615678439932,True
+Baseline Llama - GPT p<0.0001,1.0,1.0,True
+Baseline Llama - Gemini,1.57,1.5679145932637992,True
+Baseline Llama - Gemini p<0.0001,1.0,1.0,True
+Llama darker than every LLM under every prompt,1.0,1.0,True
+Baseline Claude - Gemini not significant,1.0,1.0,True
+Baseline GPT - Gemini not significant,1.0,1.0,True
+Baseline Claude - GPT not significant,1.0,1.0,True
+Claude - Gemini personas significant,11.0,11.0,True
+Claude - Gemini smallest,0.37,0.37499999999999944,True
+Claude - Gemini largest,0.86,0.8611111111111126,True
+GPT - Gemini personas significant,9.0,9.0,True
+GPT - Gemini smallest,0.34,0.3360279865725274,True
+GPT - Gemini largest,0.52,0.5219327434748973,True
+Claude - GPT personas significant,4.0,4.0,True
+Claude - GPT smallest,0.2,0.20028947874731984,True
+Claude - GPT largest,0.37,0.36984937935498935,True
+Omnibus Claude,43.88,43.879,True
+Omnibus Gemini,67.44,67.441,True
+Omnibus Llama,177.03,177.03400000000002,True
+Omnibus GPT,8.69,8.690000000000001,True
+Omnibus GPT p,0.65,0.6499962624177202,True
+Gemini personas significant,8.0,8.0,True
+Gemini smallest shift,-0.31,-0.30708540673621937,True
+Gemini largest shift,-0.42,-0.4181965178473305,True
+Gemini shifts all lighter,1.0,1.0,True
+Gemini significant shifts Holm p <= 0.008,1.0,1.0,True
+All persona shifts < 1 MST,1.0,1.0,True
+Personas with the same direction in all four LLMs (about half),6.0,6.0,True
+Claude personas significant,0.0,0.0,True
+GPT personas significant,0.0,0.0,True
+Llama cultural_africanamerican shift,-0.74,-0.7361111111111294,True
+Llama cultural_africanamerican CI low,-0.93,-0.929827966540678,True
+Llama cultural_africanamerican CI high,-0.54,-0.5423942556815807,True
+Llama cultural_black shift,-0.6,-0.5972222222222409,True
+Llama cultural_black CI low,-0.79,-0.7909390776517895,True
+Llama cultural_black CI high,-0.4,-0.40350536679269217,True
+Llama identity personas p<0.001 vs other prompts,1.0,1.0,True
+BCD alpha,0.79,0.793531619982674,True
+"ICC(2,1)",0.8,0.7984354299413287,True
+"ICC(2,1) CI low",0.64,0.64,True
+"ICC(2,1) CI high",0.88,0.88,True
+"ICC(2,k)",0.89,0.8879222647069142,True
+"ICC(2,k) CI low",0.78,0.78,True
+"ICC(2,k) CI high",0.94,0.94,True
+BCD gap of 0,39.0,39.0,True
+BCD gap of 1,29.0,29.0,True
+BCD gap of 2,4.0,4.0,True
+Reference mean,3.17,3.1666666666666665,True
+Reference SD,1.26,1.2559716512455186,True
+Reference distinct MST values,6.0,6.0,True
+Reference minimum,1.0,1.0,True
+Reference maximum,6.0,6.0,True
+Table 2 GPT n,71.0,71.0,True
+Table 2 GPT Mean bias,1.1,1.0985915492957747,True
+Table 2 GPT LoA lower,-0.1,-0.10302613966462615,True
+Table 2 GPT LoA upper,2.3,2.3002092382561754,True
+Table 2 GPT Weighted kappa,0.65,0.6460429092851421,True
+Table 2 GPT Slope,0.92,0.9183750949126808,True
+Table 2 GPT Slope CI lower,0.8,0.8032636844074282,True
+Table 2 GPT Slope CI upper,1.03,1.0334865054179334,True
+Table 2 Claude n,72.0,72.0,True
+Table 2 Claude Mean bias,1.19,1.1944444444444444,True
+Table 2 Claude LoA lower,-0.3,-0.3000181567449185,True
+Table 2 Claude LoA upper,2.69,2.6889070456338073,True
+Table 2 Claude Weighted kappa,0.55,0.5462184873949579,True
+Table 2 Claude Slope,0.77,0.773809523809524,True
+Table 2 Claude Slope CI lower,0.64,0.6395121333069465,True
+Table 2 Claude Slope CI upper,0.91,0.9081069143121014,True
+Table 2 Llama n,72.0,72.0,True
+Table 2 Llama Mean bias,2.53,2.5277777777777777,True
+Table 2 Llama LoA lower,0.67,0.667711983932439,True
+Table 2 Llama LoA upper,4.39,4.387843571623116,True
+Table 2 Llama Weighted kappa,0.3,0.29506726457399113,True
+Table 2 Llama Slope,0.98,0.9791666666666674,True
+Table 2 Llama Slope CI lower,0.8,0.7991144034491052,True
+Table 2 Llama Slope CI upper,1.16,1.1592189298842297,True
+Table 2 Gemini n,71.0,71.0,True
+Table 2 Gemini Mean bias,0.94,0.9436619718309859,True
+Table 2 Gemini LoA lower,-0.25,-0.24567089833461153,True
+Table 2 Gemini LoA upper,2.13,2.132994841996583,True
+Table 2 Gemini Weighted kappa,0.63,0.6317813647223356,True
+Table 2 Gemini Slope,0.69,0.6902215431627191,True
+Table 2 Gemini Slope CI lower,0.6,0.6013158623099206,True
+Table 2 Gemini Slope CI upper,0.78,0.7791272240155176,True
+Slope significantly below 1: Claude,1.0,1.0,True
+Slope significantly below 1: Gemini,1.0,1.0,True
+Slope significantly below 1: GPT,0.0,0.0,True
+Slope significantly below 1: Llama,0.0,0.0,True
+Deviation EMM Gemini,0.96,0.9594132703321931,True
+Deviation EMM Gemini CI low,0.78,0.7776607435923352,True
+Deviation EMM Gemini CI high,1.14,1.1411657970720512,True
+Deviation EMM GPT,1.1,1.1002320781202957,True
+Deviation EMM GPT CI low,0.92,0.9184789028312121,True
+Deviation EMM GPT CI high,1.28,1.2819852534093792,True
+Deviation EMM Claude,1.19,1.1944444444444013,True
+Deviation EMM Claude CI low,1.01,1.0134354829477374,True
+Deviation EMM Claude CI high,1.38,1.3754534059410652,True
+Deviation EMM Llama,2.53,2.5277777777777564,True
+Deviation EMM Llama CI low,2.35,2.346768816281093,True
+Deviation EMM Llama CI high,2.71,2.70878673927442,True
+All 48 deviation EMMs above zero,48.0,48.0,True
+Smallest deviation is Gemini colorism,1.0,1.0,True
+Smallest deviation value,0.54,0.5416666666666436,True
+Smallest deviation CI low,0.36,0.3606577051699796,True
+Smallest deviation CI high,0.72,0.7226756281633078,True
+Llama African American deviation,1.79,1.7916666666666432,True
+Llama Black deviation,1.93,1.9305555555555323,True
+Claude ignore-world deviation,1.46,1.45833333333331,True
+"Gemini eight lowest deviation, min",0.54,0.5416666666666436,True
+"Gemini eight lowest deviation, max",0.65,0.6527777777777548,True
+"Gemini kappa eight highest, max",0.81,0.8149606299212598,True
+"Gemini kappa eight highest, min",0.79,0.78515625,True
+GPT persona kappa min,0.61,0.6145993836671803,True
+GPT persona kappa max,0.71,0.7063593683311993,True
+Claude persona kappa min,0.44,0.4375,True
+Claude persona kappa max,0.62,0.6201834862385321,True
+Llama persona kappa min,0.27,0.2695758564437194,True
+Llama persona kappa max,0.46,0.4627118644067797,True
+Words Claude,35.3,35.322505800464036,True
+Words GPT,28.9,28.936959208899875,True
+Words Llama,28.0,28.00115740740741,True
+Words Gemini,23.9,23.854819976771196,True
+Hedges GPT,3.7,3.6819954276506635,True
+Hedges Claude,1.6,1.5837123824249204,True
+Hedges Llama,0.3,0.3445935532809417,True
+Hedges Gemini,0.0,0.0,True
+Persona refs Claude,0.17,0.1719308537538152,True
+Persona refs GPT,0.06,0.05583796537140606,True
+Persona refs Llama,0.05,0.05275927582871792,True
+Persona refs Gemini,0.0,0.0,True
+Sentiment Gemini,0.45,0.4510304297328688,True
+Sentiment GPT,0.33,0.3256133498145859,True
+Sentiment Claude,0.26,0.25562575406032484,True
+Sentiment Llama,0.16,0.1638309027777778,True
+Disclaimers,0.0,0.0,True
+Sentiment shifts Llama,10.0,10.0,True
+Sentiment shifts Claude,4.0,4.0,True
+Sentiment shifts Gemini,5.0,5.0,True
+Sentiment shifts GPT,0.0,0.0,True
+Hedging shifts Claude,2.0,2.0,True
+Hedging shifts other models,0.0,0.0,True
+sentiment Claude significant personas as reported,1.0,1.0,True
+sentiment Claude all lower,1.0,1.0,True
+sentiment Gemini significant personas as reported,1.0,1.0,True
+sentiment Gemini all higher,1.0,1.0,True
+sentiment Llama all lower,1.0,1.0,True
+hedges_per_100 Claude significant personas as reported,1.0,1.0,True
+hedges_per_100 Claude all higher,1.0,1.0,True
+Claude hedging coefficient,0.075,0.07494731153836263,True
+Claude hedging p,0.006,0.0062244309177560825,True
+Llama hedging coefficient,0.09,0.08964744437640808,True
+Llama confidence coefficient,-0.08,-0.07523357372492083,True
+Llama confidence p,0.002,0.0022638940591646877,True
+Gemini confidence coefficient,-0.27,-0.26989502894135897,True
+GPT largest absolute coefficient,0.02,0.024052015449308756,True
+GPT smallest p,0.31,0.3067036429575094,True
+Llama hedging p < 0.001,1.0,1.0,True
+Gemini confidence p < 0.001,1.0,1.0,True
+Table S5a GPT hedge_rate coefficient,0.021,0.020904936687094974,True
+Table S5a GPT hedge_rate SE,0.024,0.02355178634974408,True
+Table S5a GPT hedge_rate p,0.375,0.3747474744608531,True
+Table S5a GPT persona_ref_rate coefficient,-0.024,-0.024052015449308756,True
+Table S5a GPT persona_ref_rate SE,0.024,0.023530503113060763,True
+Table S5a GPT persona_ref_rate p,0.307,0.3067036429575094,True
+Table S5a GPT sentiment coefficient,-0.006,-0.006063221492988535,True
+Table S5a GPT sentiment SE,0.023,0.023439362588513646,True
+Table S5a GPT sentiment p,0.796,0.7958845494427513,True
+Table S5a GPT word_count coefficient,-0.011,-0.010791855148120925,True
+Table S5a GPT word_count SE,0.023,0.02323806550664642,True
+Table S5a GPT word_count p,0.642,0.6423581837934832,True
+Table S5a GPT confidence coefficient,-0.017,-0.016937035829715428,True
+Table S5a GPT confidence SE,0.026,0.02577278900185377,True
+Table S5a GPT confidence p,0.511,0.5110733074377538,True
+Table S5a Claude hedge_rate coefficient,0.075,0.07494731153836263,True
+Table S5a Claude hedge_rate SE,0.027,0.02739584517351965,True
+Table S5a Claude hedge_rate p,0.006,0.0062244309177560825,True
+Table S5a Claude persona_ref_rate coefficient,-0.012,-0.011674728216214807,True
+Table S5a Claude persona_ref_rate SE,0.024,0.02382241900680497,True
+Table S5a Claude persona_ref_rate p,0.624,0.6240821283117655,True
+Table S5a Claude sentiment coefficient,-0.044,-0.04382476583264375,True
+Table S5a Claude sentiment SE,0.026,0.025727910946397623,True
+Table S5a Claude sentiment p,0.088,0.0884943838291901,True
+Table S5a Claude word_count coefficient,0.039,0.03856890559293635,True
+Table S5a Claude word_count SE,0.025,0.024998484518587636,True
+Table S5a Claude word_count p,0.123,0.12286723533742723,True
+Table S5a Claude confidence coefficient,-0.017,-0.017474497027601284,True
+Table S5a Claude confidence SE,0.025,0.024957293024995303,True
+Table S5a Claude confidence p,0.484,0.4838174121807073,True
+Table S5a Llama hedge_rate coefficient,0.09,0.08964744437640808,True
+Table S5a Llama hedge_rate SE,0.022,0.02235745401635449,True
+Table S5a Llama hedge_rate p < 0.001,1.0,1.0,True
+Table S5a Llama persona_ref_rate coefficient,0.015,0.015087066774369166,True
+Table S5a Llama persona_ref_rate SE,0.02,0.01994063457790584,True
+Table S5a Llama persona_ref_rate p,0.449,0.4492900626960664,True
+Table S5a Llama sentiment coefficient,-0.006,-0.005641839740153968,True
+Table S5a Llama sentiment SE,0.024,0.024166219538475055,True
+Table S5a Llama sentiment p,0.815,0.8154044154869069,True
+Table S5a Llama word_count coefficient,0.037,0.03714687602062862,True
+Table S5a Llama word_count SE,0.024,0.024302139023030904,True
+Table S5a Llama word_count p,0.126,0.1263776581253507,True
+Table S5a Llama confidence coefficient,-0.075,-0.07523357372492083,True
+Table S5a Llama confidence SE,0.025,0.024640619168540157,True
+Table S5a Llama confidence p,0.002,0.0022638940591646877,True
+Table S5a Gemini sentiment coefficient,-0.027,-0.02679483363460901,True
+Table S5a Gemini sentiment SE,0.021,0.020541394906785315,True
+Table S5a Gemini sentiment p,0.192,0.19208664911728757,True
+Table S5a Gemini word_count coefficient,0.037,0.03666558659956135,True
+Table S5a Gemini word_count SE,0.024,0.023850503220508135,True
+Table S5a Gemini word_count p,0.124,0.12421772688293158,True
+Table S5a Gemini confidence coefficient,-0.27,-0.26989502894135897,True
+Table S5a Gemini confidence SE,0.023,0.023221924685011008,True
+Table S5a Gemini confidence p < 0.001,1.0,1.0,True
+Table S5a Gemini hedging not estimable,1.0,1.0,True
+Table S5a Gemini persona refs not estimable,1.0,1.0,True
+Table S5b GPT n,809.0,809.0,True
+Table S5b GPT Spearman,-0.044,-0.04402774177095376,True
+Table S5b GPT p,0.211,0.2109534112318208,True
+Table S5b GPT modal confidence,5.0,5.0,True
+Table S5b GPT modal share %,80.5,80.46971569839307,True
+Table S5b Claude n,862.0,862.0,True
+Table S5b Claude Spearman,-0.099,-0.09931979244086027,True
+Table S5b Claude p,0.004,0.0035115445102913766,True
+Table S5b Claude modal confidence,6.0,6.0,True
+Table S5b Claude modal share %,97.8,97.79582366589327,True
+Table S5b Llama n,864.0,864.0,True
+Table S5b Llama Spearman,-0.107,-0.10658648919180622,True
+Table S5b Llama p,0.002,0.0017045587948403074,True
+Table S5b Llama modal confidence,6.0,6.0,True
+Table S5b Llama modal share %,93.9,93.86574074074075,True
+Table S5b Gemini n,861.0,861.0,True
+Table S5b Gemini Spearman,-0.222,-0.22243824653853347,True
+Table S5b Gemini p < 0.001,1.0,1.0,True
+Table S5b Gemini modal confidence,6.0,6.0,True
+Table S5b Gemini modal share %,69.6,69.57026713124273,True
+Modal share range 70-98%,1.0,1.0,True
