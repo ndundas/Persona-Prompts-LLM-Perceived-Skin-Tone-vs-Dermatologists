@@ -1,6 +1,6 @@
 # Data
 
-The data in this folder are licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). `monk_scale.png` is the Monk Skin Tone Scale reference shown to the LLMs and dermatologists; it is not study data and is included so the collection script can run.
+`monk_scale.png` is the Monk Skin Tone Scale reference shown to the LLMs and dermatologists; it is not study data and is included so the collection script can run.
 
 ## `long_df.csv`: 3,396 valid ratings
 
