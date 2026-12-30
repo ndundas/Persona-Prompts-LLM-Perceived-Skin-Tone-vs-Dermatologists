@@ -20,9 +20,7 @@ The 72 synthetic face images are in the `images/` folder at the top of this repo
 - Python 3.13 and R 4.4 or later. Package versions are pinned in `requirements.txt` and `install_r_packages.R`.
 - Tested on macOS 26 (Apple silicon) with Python 3.13.3 and R 4.4.2. No special hardware is needed.
 
-## Installation
-
-Takes about 5 minutes on a typical computer.
+## Installation of Packages
 
 ```bash
 python3 -m venv .venv
